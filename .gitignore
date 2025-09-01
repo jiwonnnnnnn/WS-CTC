@@ -187,4 +187,4 @@ slurm*.out
 **.cff
 **.in
 **.toml
-**.
+.**
