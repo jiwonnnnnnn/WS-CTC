@@ -182,9 +182,10 @@ nemo_experiments/
 
 slurm*.out
 
-**.yml
-**.md
-**.cff
-**.in
-**.toml
-.**
+.*
+*.yml
+*.yaml
+*.md
+*.cff
+*.in
+*.toml
