@@ -195,3 +195,9 @@ kenlm_data/
 *.ckpt
 *.nemo
 *.arpa
+
+*.pt
+*.bin
+*.model
+
+.secrets.baseline
